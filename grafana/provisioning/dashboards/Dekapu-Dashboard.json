@@ -1260,7 +1260,7 @@
           "refId": "A"
         }
       ],
-      "title": "スキルポイント使用数",
+      "title": "スキルポイント消費数",
       "type": "stat"
     },
     {
@@ -1380,7 +1380,7 @@
           "refId": "A"
         }
       ],
-      "title": "黒箱獲得総数",
+      "title": "黒箱総獲得数",
       "type": "stat"
     },
     {
@@ -1868,7 +1868,7 @@
             "type": "influxdb",
             "uid": "beyps6l9ombk0e"
           },
-          "query": "from(bucket: \"dekapu-log\")\r\n  |> range(start: -1d)\r\n  |> filter(fn: (r) => r._measurement == \"mpp-savedata\")\r\n  |> filter(fn: (r) => r._field == \"pallot_lot_t1\")\r\n  |> filter(fn: (r) => r.user == \"${user}\")\r\n  |> last()\r\n  |> drop(columns: [\"user\", \"_measurement\"])\r\n  |> map(fn: (r) => ({ r with _field: \"2段目\" }))",
+          "query": "from(bucket: \"dekapu-log\")\r\n  |> range(start: -1d)\r\n  |> filter(fn: (r) => r._measurement == \"mpp-savedata\")\r\n  |> filter(fn: (r) => r._field == \"pallot_lot_t1\")\r\n  |> filter(fn: (r) => r.user == \"${user}\")\r\n  |> last()\r\n  |> drop(columns: [\"user\", \"_measurement\"])\r\n  |> map(fn: (r) => ({ r with _field: \"二段目\" }))",
           "refId": "A"
         },
         {
@@ -1876,7 +1876,7 @@
             "type": "influxdb",
             "uid": "beyps6l9ombk0e"
           },
-          "query": "from(bucket: \"dekapu-log\")\r\n  |> range(start: -1d)\r\n  |> filter(fn: (r) => r._measurement == \"mpp-savedata\")\r\n  |> filter(fn: (r) => r._field == \"pallot_lot_t2\")\r\n  |> filter(fn: (r) => r.user == \"${user}\")\r\n  |> last()\r\n  |> drop(columns: [\"user\", \"_measurement\"])\r\n  |> map(fn: (r) => ({ r with _field: \"3段目\" }))",
+          "query": "from(bucket: \"dekapu-log\")\r\n  |> range(start: -1d)\r\n  |> filter(fn: (r) => r._measurement == \"mpp-savedata\")\r\n  |> filter(fn: (r) => r._field == \"pallot_lot_t2\")\r\n  |> filter(fn: (r) => r.user == \"${user}\")\r\n  |> last()\r\n  |> drop(columns: [\"user\", \"_measurement\"])\r\n  |> map(fn: (r) => ({ r with _field: \"三段目\" }))",
           "refId": "B"
         },
         {
@@ -1884,7 +1884,7 @@
             "type": "influxdb",
             "uid": "beyps6l9ombk0e"
           },
-          "query": "from(bucket: \"dekapu-log\")\r\n  |> range(start: -1d)\r\n  |> filter(fn: (r) => r._measurement == \"mpp-savedata\")\r\n  |> filter(fn: (r) => r._field == \"pallot_lot_t3\")\r\n  |> filter(fn: (r) => r.user == \"${user}\")\r\n  |> last()\r\n  |> drop(columns: [\"user\", \"_measurement\"])\r\n  |> map(fn: (r) => ({ r with _field: \"最終段\" }))",
+          "query": "from(bucket: \"dekapu-log\")\r\n  |> range(start: -1d)\r\n  |> filter(fn: (r) => r._measurement == \"mpp-savedata\")\r\n  |> filter(fn: (r) => r._field == \"pallot_lot_t3\")\r\n  |> filter(fn: (r) => r.user == \"${user}\")\r\n  |> last()\r\n  |> drop(columns: [\"user\", \"_measurement\"])\r\n  |> map(fn: (r) => ({ r with _field: \"最終段階\" }))",
           "refId": "C"
         },
         {
@@ -1892,7 +1892,7 @@
             "type": "influxdb",
             "uid": "beyps6l9ombk0e"
           },
-          "query": "from(bucket: \"dekapu-log\")\r\n  |> range(start: -1d)\r\n  |> filter(fn: (r) => r._measurement == \"mpp-savedata\")\r\n  |> filter(fn: (r) => r._field == \"pallot_lot_t4\")\r\n  |> filter(fn: (r) => r.user == \"${user}\")\r\n  |> last()\r\n  |> drop(columns: [\"user\", \"_measurement\"])\r\n  |> map(fn: (r) => ({ r with _field: \"秘密の段\" }))\r\n",
+          "query": "from(bucket: \"dekapu-log\")\r\n  |> range(start: -1d)\r\n  |> filter(fn: (r) => r._measurement == \"mpp-savedata\")\r\n  |> filter(fn: (r) => r._field == \"pallot_lot_t4\")\r\n  |> filter(fn: (r) => r.user == \"${user}\")\r\n  |> last()\r\n  |> drop(columns: [\"user\", \"_measurement\"])\r\n  |> map(fn: (r) => ({ r with _field: \"秘密の段階\" }))\r\n",
           "refId": "D"
         }
       ],
@@ -2328,7 +2328,7 @@
           "refId": "A"
         }
       ],
-      "title": " S-JP獲得回数",
+      "title": "S-JP獲得回数",
       "type": "stat"
     },
     {
@@ -2596,7 +2596,7 @@
             "type": "influxdb",
             "uid": "beyps6l9ombk0e"
           },
-          "query": "from(bucket: \"dekapu-log\")\r\n  |> range(start: -1d)\r\n  |> filter(fn: (r) => r._measurement == \"mpp-savedata\")\r\n  |> filter(fn: (r) => r._field == \"pallot_lot_t0\")\r\n  |> filter(fn: (r) => r.user == \"${user}\")\r\n  |> last()\r\n",
+          "query": "from(bucket: \"dekapu-log\")\r\n  |> range(start: -1d)\r\n  |> filter(fn: (r) => r._measurement == \"mpp-savedata\")\r\n  |> filter(fn: (r) => r._field == \"palball_get\")\r\n  |> filter(fn: (r) => r.user == \"${user}\")\r\n  |> last()\r\n",
           "refId": "A"
         }
       ],
@@ -2716,7 +2716,7 @@
             "type": "influxdb",
             "uid": "beyps6l9ombk0e"
           },
-          "query": "from(bucket: \"dekapu-log\")\r\n  |> range(start: -1d)\r\n  |> filter(fn: (r) => r._measurement == \"mpp-savedata\")\r\n  |> filter(fn: (r) => r._field == \"dc_palball_get_100\" or r._field == \"pallot_lot_t0\")\r\n  |> filter(fn: (r) => r.user == \"${user}\")\r\n  |> last()\r\n  |> pivot(\r\n      rowKey:[\"_time\"],\r\n      columnKey:[\"_field\"],\r\n      valueColumn:\"_value\"\r\n    )\r\n  |> map(fn: (r) => ({\r\n      _time: r._time,\r\n      _value: if exists r.pallot_lot_t0 and r.pallot_lot_t0 != 0.0 \r\n              then float(v: r.dc_palball_get_100) / float(v: r.pallot_lot_t0) \r\n              else 0.0\r\n    }))\r\n",
+          "query": "from(bucket: \"dekapu-log\")\r\n  |> range(start: -1d)\r\n  |> filter(fn: (r) => r._measurement == \"mpp-savedata\")\r\n  |> filter(fn: (r) => r._field == \"dc_palball_get_100\" or r._field == \"palball_get\")\r\n  |> filter(fn: (r) => r.user == \"${user}\")\r\n  |> last()\r\n  |> pivot(\r\n      rowKey:[\"_time\"],\r\n      columnKey:[\"_field\"],\r\n      valueColumn:\"_value\"\r\n    )\r\n  |> map(fn: (r) => ({\r\n      _time: r._time,\r\n      _value: if exists r.palball_get and r.palball_get != 0.0 \r\n              then float(v: r.dc_palball_get_100) / float(v: r.palball_get) \r\n              else 0.0\r\n    }))\r\n",
           "refId": "A"
         }
       ],
@@ -3383,7 +3383,7 @@
               "mode": "off"
             }
           },
-          "displayName": "周回数",
+          "displayName": "S-JP獲得数",
           "thresholds": {
             "mode": "absolute",
             "steps": [
@@ -3437,7 +3437,7 @@
             "type": "influxdb",
             "uid": "beyps6l9ombk0e"
           },
-          "query": "from(bucket: \"dekapu-log\")\r\n  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)\r\n  |> filter(fn: (r) => r._measurement == \"mpp-savedata\")\r\n  |> filter(fn: (r) => r._field == \"jack_get\")\r\n  |> filter(fn: (r) => r.user == \"${user}\")\r\n  |> aggregateWindow(every: 1h, fn: last, createEmpty: false, timeSrc: \"_start\")\r\n  |> difference(nonNegative: true)\r\n  |> rename(columns: {_value: \"sqr_step\"})\r\n",
+          "query": "from(bucket: \"dekapu-log\")\r\n  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)\r\n  |> filter(fn: (r) => r._measurement == \"mpp-savedata\")\r\n  |> filter(fn: (r) => r._field == \"jack_get\")\r\n  |> filter(fn: (r) => r.user == \"${user}\")\r\n  |> aggregateWindow(every: 1h, fn: last, createEmpty: false, timeSrc: \"_start\")\r\n  |> difference(nonNegative: true)\r\n",
           "refId": "A"
         }
       ],
@@ -3613,7 +3613,7 @@
           "refId": "A"
         }
       ],
-      "title": "すごろく獲得回数",
+      "title": "すごろく進行回数",
       "type": "stat"
     },
     {
@@ -3708,7 +3708,7 @@
               "mode": "off"
             }
           },
-          "displayName": "進行回数",
+          "displayName": "合計マス数",
           "thresholds": {
             "mode": "absolute",
             "steps": [
@@ -3766,7 +3766,7 @@
           "refId": "A"
         }
       ],
-      "title": "1時間当たりの進行回数推移",
+      "title": "1時間当たりの合計マス数推移",
       "type": "barchart"
     },
     {
@@ -3875,7 +3875,7 @@
             "axisBorderShow": false,
             "axisCenteredZero": false,
             "axisColorMode": "text",
-            "axisLabel": "獲得回数",
+            "axisLabel": "進行回数",
             "axisPlacement": "auto",
             "barAlignment": 0,
             "barWidthFactor": 0.6,
@@ -3908,7 +3908,7 @@
               "mode": "off"
             }
           },
-          "displayName": "獲得回数",
+          "displayName": "進行回数",
           "thresholds": {
             "mode": "absolute",
             "steps": [
@@ -3932,12 +3932,12 @@
                 "value": "right"
               },
               {
-                "id": "custom.axisLabel",
-                "value": "進行回数"
+                "id": "displayName",
+                "value": "合計マス数"
               },
               {
-                "id": "displayName",
-                "value": "進行回数"
+                "id": "custom.axisLabel",
+                "value": "合計マス数"
               }
             ]
           }
@@ -4048,7 +4048,7 @@
           "refId": "A"
         }
       ],
-      "title": "すごろく進行回数",
+      "title": "すごろく合計マス数",
       "type": "stat"
     },
     {
@@ -4776,7 +4776,7 @@
           "refId": "A"
         }
       ],
-      "title": " 最大ボールナンバー",
+      "title": "最大ボールナンバー",
       "type": "stat"
     },
     {
@@ -4836,7 +4836,7 @@
           "refId": "A"
         }
       ],
-      "title": "ラフラボール獲得数",
+      "title": "ラフラボール獲得回数",
       "type": "stat"
     },
     {
@@ -5855,7 +5855,7 @@
   },
   "timezone": "browser",
   "title": "でかプ実績",
-  "version": 102,
+  "version": 104,
   "uid": "3c5b522f-0576-4cf2-8bfa-bb3faf99c710",
   "id": 1
 }
